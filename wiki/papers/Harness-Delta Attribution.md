@@ -1,6 +1,6 @@
 # Harness-Delta Attribution: Dissecting Gains from Harness Evolution
 
-**Source:** `raw/papers/2610.22466v1.pdf` (Wenxuan Ding et al., arXiv:2610.22466v1, 2026-10-15)
+**Source:** `raw/papers/paper-harness_delta_attribution.pdf` (Wenxuan Ding et al., arXiv:2610.22466v1, 2026-10-15)
 
 ## Question and protocol
 
