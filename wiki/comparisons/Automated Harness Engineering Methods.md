@@ -21,3 +21,5 @@ These systems all treat some model-external agent structure as an improvement ta
 - **How to read a score delta:** HDA shows why search-set and held-out scores should be supplemented with compute matching and artifact audits. Its decomposition is diagnostic rather than definitive: detected overfitting is a lower bound, and residual gain is an upper bound on generalizable improvement. See [[Harness Evolution Gain Attribution]].
 
 For when revisions take effect, see [[Online and Offline Harness Improvement]]. For a broader taxonomy of update targets, see [[Agent Self-Improvement]] and [[Recursive Self-Improvement Mechanisms]].
+
+[[Freehand]] and [[MiniMax Code]] provide useful design counterpoints: one minimizes prescribed harness decisions, while the other explicitly engineers multi-layer resource efficiency. They are designed harnesses rather than harness-evolution methods; compare them in [[Agent Harness Design and Efficiency Comparison]].

@@ -19,6 +19,8 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[HarnessX]] - composes typed harness processors and evolves them with trace-driven AEGIS; also studies harness–model co-evolution.
 - [[AI R&D Automation Analysis]] - reviews evidence, conditional feedback-loop scenarios, risks, and policy options for AI R&D automation.
 - [[Harness-Delta Attribution]] - separates benchmark overfitting, test-time scaling, and residual gains in harness evolution.
+- [[Freehand]] - tests a minimal shell-and-editable-memory harness for frontier agents.
+- [[MiniMax Code]] - technical report on token, attention, and reusable-capability efficiency in a coding-agent harness.
 - [[SGLang]] - language/runtime co-design for executing structured, multi-call LLM programs.
 - [[Vortex]] - programmable, paged-layout-aware sparse attention serving for LLM decode.
 
@@ -31,6 +33,7 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[Agent Self-Improvement]] - mechanisms that improve an agent's working procedure during or across tasks, and their evidence boundaries.
 - [[AI R&D Automation and Intelligence Explosion]] - distinguishes benchmarked harness/optimizer improvement from broader, uncertain AI R&D feedback scenarios.
 - [[Harness Evolution Gain Attribution]] - evaluation framework for interpreting harness score gains after compute matching and artifact neutralization.
+- [[Agent Harness Design and Efficiency]] - design dimensions and model/task-dependent trade-offs in agent harnesses.
 - [[Cache Engineering]] - operation-history-aware control of active KV states.
 - [[IO-Aware Attention]] - FlashAttention's IO-aware exact attention, online softmax, and recomputation.
 - [[Paged KV Cache]] - shared physical KV pages, indirection, and prefix-cache-compatible layout.
@@ -44,5 +47,6 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[Online and Offline Harness Improvement]] - task-specific online harness revision versus offline or externally scheduled optimization.
 - [[Recursive Self-Improvement Mechanisms]] - distinguishes the level being modified and how recursive gains are evaluated.
 - [[Automated Harness Engineering Methods]] - compares harness search substrates, trace feedback, edit controls, and weight updates.
+- [[Agent Harness Design and Efficiency Comparison]] - contrasts autonomy-first, efficiency-engineered, and evolved harness approaches.
 - [[Exact IO-Aware and Sparse Attention]] - FlashAttention's kernel-level IO optimization versus Vortex's programmable dynamic sparse serving.
 - [[SGLang and Vortex]] - prefix KV reuse across program calls versus query-dependent sparse KV selection.
