@@ -29,7 +29,7 @@ This wiki focuses on topics including:
 - `wiki/concepts/` contains reusable technical concepts.
 - `wiki/comparisons/` contains comparisons and synthesized analyses.
 - Pages can connect topics across ML systems, agents, and RSI; they are not separate silos.
-- `index.md` is the main knowledge index.
+- [index.md](index.md) is the main knowledge index.
 - `log.md` records the evolution of the knowledge base.
 
 ## Workflow
