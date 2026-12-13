@@ -1,6 +1,6 @@
 # What if Automating AI R&D Triggers an Intelligence Explosion?
 
-**Source:** `raw/papers/2609.36054v2.pdf` (Alan Chan, Christoph Winter et al., arXiv:2609.36054v2, 2026-10-26)
+**Source:** `raw/papers/paper-ai_r_and_d_automation.pdf` (Alan Chan, Christoph Winter et al., arXiv:2609.36054v2, 2026-10-26)
 
 ## Scope and central scenario
 

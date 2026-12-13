@@ -1,6 +1,6 @@
 # InferenceBench: A Benchmark for Open-Ended LLM Inference Optimization by AI Agents
 
-**Source:** [[raw/papers/paper-InferenceBench.pdf|InferenceBench paper]] (Yeon, Rank, and Andriushchenko, 2026)
+**Source:** [[raw/papers/paper-inferencebench.pdf|InferenceBench paper]] (Yeon, Rank, and Andriushchenko, 2026)
 
 **Related:** [[Agentic Inference Optimization Evaluation]], [[SGLang]], [[Vortex]], [[ServerBench]], [[ServerBench and Agentic Inference Optimization Benchmarks]]
 

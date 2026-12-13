@@ -1,6 +1,6 @@
 # Agent Harness Design and Efficiency
 
-**Sources:** [[Freehand]], [[MiniMax Code]], [[Meta-Harness]], [[AHE]], [[HarnessX]], [[Harness-Delta Attribution]]
+**Sources:** [[Freehand]], [[MiniMax Code]], [[Meta-Harness]], [[AHE]], [[HarnessX]], [[Harness-Delta Attribution]], [[SHarP]]
 
 An agent harness controls how a model receives context, acts through tools, manages state, and spends resources. Its design is a joint choice with the model and task: scaffolding can provide useful structure to a weaker model, while fixed workflows and interfaces can restrict a stronger model that could adapt its behavior to the task.
 
@@ -20,6 +20,7 @@ An agent harness controls how a model receives context, acts through tools, mana
 [[MiniMax Code]] engineers a richer set of mechanisms to reduce repeated context costs and human coordination. Its three-layer model separates token efficiency, attention efficiency, and capability reuse. This lets a harness explicitly expose, defer, batch, compact, route, and package work, while imposing a quality gate on efficiency claims. The report also documents the limits of its metrics, including simulated attention estimates and missing counterfactual reuse measurements.
 
 These results are not contradictory head-to-head evidence: model families, tasks, versions, baselines, and metrics differ. Together they motivate measuring harness complexity as a function of model capability and task horizon rather than assuming that either “more scaffolding” or “less scaffolding” is universally better.
+[[SHarP]] adds a subtractive design question: which existing modules can be removed while preserving performance and reducing token cost? Its ablations show substantial but task-dependent redundancy, including cases where removed stopping or retrieval mechanisms increase cost or where aggressive pruning harms success. This supports measuring each module in context rather than assuming complexity is either beneficial or wasteful.
 
 ## Harnesses as design or optimization targets
 

@@ -31,6 +31,12 @@ Files under `raw/` are sources of truth.
 Never modify, rewrite, rename, or delete files under `raw/` unless explicitly
 requested by the user.
 
+For research PDFs in `raw/papers/`, use the stable filename form
+`paper-<lowercase-title-slug>.pdf` (lowercase ASCII words separated by
+underscores). Apply this when adding a source; change an existing source name
+only when the user explicitly requests a naming cleanup. Update every wiki link
+when a requested rename is made, and preserve the PDF bytes.
+
 
 ## wiki/papers/
 

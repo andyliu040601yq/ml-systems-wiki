@@ -1,6 +1,6 @@
 # TAO: Tool-Aware Joint Scheduling for LLM-Based Agentic Serving
 
-**Source:** [[raw/papers/2610.37230v1.pdf|TAO paper]] (Li et al., arXiv:2610.37230v1, 2026)
+**Source:** [[raw/papers/paper-tao.pdf|TAO paper]] (Li et al., arXiv:2610.37230v1, 2026)
 
 **Related:** [[Tool-Aware Joint Scheduling]], [[Harness–Engine Coordination]], [[Paged KV Cache]], [[SGLang]], [[HEAR Protocol]], [[Agentic Serving Scheduling HEAR and TAO]]
 

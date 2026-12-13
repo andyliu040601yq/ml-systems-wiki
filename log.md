@@ -13,3 +13,4 @@
 - 2026-11-28 - Ingested Harness-Delta Attribution; added a reusable framework for separating benchmark overfitting, test-time scaling, and residual harness-evolution gains, and integrated it into the harness-method comparison.
 - 2026-12-10 - Ingested Freehand and MiniMax Code; integrated autonomy-first versus efficiency-engineered harness design, resource accounting, and model-capability-dependent scaffolding trade-offs.
 - 2026-11-30 - Renamed the Harness-Delta Attribution source PDF to the repository's `paper-<title>.pdf` naming convention and updated its wiki source reference.
+- 2026-12-14 - Ingested SHarP; integrated its task-dependent, saliency-guided harness pruning evidence into harness design and engineering comparisons, and standardized all paper PDFs as `paper-<lowercase-title-slug>.pdf` with wiki links updated.

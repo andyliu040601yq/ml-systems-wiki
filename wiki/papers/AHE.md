@@ -1,7 +1,7 @@
 # Agentic Harness Engineering (AHE)
 
 **Full title:** *Agentic Harness Engineering: Observability-Driven Automatic Evolution of Coding-Agent Harnesses*
-**Source:** `raw/papers/2604.25850v5.pdf` (Jiahang Lin et al., arXiv:2604.25850v5, 2026-11-22)
+**Source:** `raw/papers/paper-agentic_harness_engineering.pdf` (Jiahang Lin et al., arXiv:2604.25850v5, 2026-11-22)
 
 ## Design
 

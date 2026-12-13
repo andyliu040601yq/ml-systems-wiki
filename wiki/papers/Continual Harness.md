@@ -1,6 +1,6 @@
 # Continual Harness: Online Adaptation for Self-Improving Foundation Agents
 
-**Source:** [[raw/papers/2605.09998v1.pdf|Continual Harness paper]] (Karten et al., arXiv:2605.09998v1, May 2026)
+**Source:** [[raw/papers/paper-continual_harness.pdf|Continual Harness paper]] (Karten et al., arXiv:2605.09998v1, May 2026)
 
 **Related:** [[Agent Self-Improvement]], [[Online and Offline Harness Improvement]], [[BOXBOX]]
 

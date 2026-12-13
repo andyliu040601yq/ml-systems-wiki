@@ -1,6 +1,6 @@
 # BOXBOX: Recursive Harness Self-Improvement for Long-Running Performance Optimization
 
-**Source:** [[raw/papers/2611.09218v1.pdf|BOXBOX paper]] (Tan et al., arXiv:2611.09218v1, 2026)
+**Source:** [[raw/papers/paper-boxbox.pdf|BOXBOX paper]] (Tan et al., arXiv:2611.09218v1, 2026)
 
 **Related:** [[Agent Self-Improvement]], [[Online and Offline Harness Improvement]], [[Agentic Inference Optimization Evaluation]], [[Harness–Engine Coordination]]
 

@@ -1,6 +1,6 @@
 # Automated Harness Engineering Methods
 
-**Papers:** [[Meta-Harness]], [[AHE]], [[HarnessX]], [[BOXBOX]], [[Continual Harness]], [[Harness-Delta Attribution]]
+**Papers:** [[Meta-Harness]], [[AHE]], [[HarnessX]], [[BOXBOX]], [[Continual Harness]], [[Harness-Delta Attribution]], [[SHarP]]
 
 These systems all treat some model-external agent structure as an improvement target, but differ in the editable object, how experience is exposed, and whether they also update model parameters. Their scores come from different benchmarks and should not be ranked against one another.
 
@@ -12,11 +12,13 @@ These systems all treat some model-external agent structure as an improvement ta
 | BOXBOX | Executable task harness during long-running software optimization | Agent-triggered edit, validation, and hot reload while preserving task execution state | Frozen in reported harness-revision loop | Focuses on online runtime continuity on PERFRACE tasks. |
 | Continual Harness | Prompt, sub-agents, skills, and memory during a continuing embodied task | In-episode refiner plus a slower teacher-assisted training loop | Updated between iterations in co-learning experiments | Pokémon environments; model-training gains depend on frontier-teacher supervision. |
 | Harness-Delta Attribution (HDA) | Evaluation of evolved harnesses rather than a new evolution method | Compares observed gain with a compute-matched baseline and an artifact-neutralized evolved harness; requires paired significance and human review at two task-dependent steps | No model update proposed | On 21 significant settings, detected overfitting and test-time scaling explained 54% and 14% of search-set gains on average; residual is only an upper bound on generalizable improvement. |
+| SHarP | Existing harness components; prunes modules rather than proposing new harness code | Single-module ablations estimate performance and token-cost saliency; held-out evaluations trace pruning trade-offs | Frozen base model | Four harnesses across five settings show task-dependent redundancy; single-module estimates do not guarantee that joint pruning is safe. |
 
 ## Cross-cutting synthesis
 
 - **Trace access:** Meta-Harness makes prior runs selectively queryable; AHE adds structured summaries with drill-down to raw traces; HarnessX turns traces and verifier outcomes into inputs to a typed, multi-stage evolution pipeline. The designs suggest a continuum between agent-directed retrieval and explicit evidence processing, not a controlled head-to-head comparison.
 - **Auditability:** AHE’s manifest makes each change a falsifiable prediction. HarnessX adds type constraints and deterministic acceptance gates. Meta-Harness leaves diagnosis and edit granularity largely to the proposer, relying on evaluation and inspectable code. BOXBOX addresses continuity and runtime validation during a live task.
+- **Subtractive versus generative search:** SHarP asks which existing modules can be removed under measured task and token-cost objectives. Meta-Harness, AHE, and HarnessX search for revised code or component configurations. SHarP is therefore related to harness engineering but does not by itself demonstrate a self-improving agent loop.
 - **What “recursive” means:** These methods mostly improve the harness used by a task agent. HarnessX and Continual Harness additionally update model weights in specific co-learning setups. [[AIDE2]] is a distinct case because the outer loop optimizes the research agent’s own code. None of the harness results alone establishes economy-wide recursive AI R&D automation; see [[AI R&D Automation and Intelligence Explosion]].
 - **How to read a score delta:** HDA shows why search-set and held-out scores should be supplemented with compute matching and artifact audits. Its decomposition is diagnostic rather than definitive: detected overfitting is a lower bound, and residual gain is an upper bound on generalizable improvement. See [[Harness Evolution Gain Attribution]].
 

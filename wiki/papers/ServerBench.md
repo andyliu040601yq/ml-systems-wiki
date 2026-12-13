@@ -1,6 +1,6 @@
 # ServerBench: How Can Coding Agents Design Specialized LLM Serving Systems?
 
-**Source:** [[raw/papers/2611.06841v1.pdf|ServerBench paper]] (Zhong et al., arXiv:2611.06841v1, 2026)
+**Source:** [[raw/papers/paper-serverbench.pdf|ServerBench paper]] (Zhong et al., arXiv:2611.06841v1, 2026)
 
 **Related:** [[Agentic Inference Optimization Evaluation]], [[InferenceBench]], [[Vortex]], [[ServerBench and Agentic Inference Optimization Benchmarks]]
 

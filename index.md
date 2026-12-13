@@ -21,6 +21,7 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[Harness-Delta Attribution]] - separates benchmark overfitting, test-time scaling, and residual gains in harness evolution.
 - [[Freehand]] - tests a minimal shell-and-editable-memory harness for frontier agents.
 - [[MiniMax Code]] - technical report on token, attention, and reusable-capability efficiency in a coding-agent harness.
+- [[SHarP]] - uses single-module ablations to prune redundant agent-harness components against task performance and token cost.
 - [[SGLang]] - language/runtime co-design for executing structured, multi-call LLM programs.
 - [[Vortex]] - programmable, paged-layout-aware sparse attention serving for LLM decode.
 

@@ -1,6 +1,6 @@
 # Meta-Harness: End-to-End Optimization of Model Harnesses
 
-**Source:** `raw/papers/2603.28052v1.pdf` (Yoonho Lee et al., arXiv:2603.28052v1, 2026-03-30)
+**Source:** `raw/papers/paper-meta_harness.pdf` (Yoonho Lee et al., arXiv:2603.28052v1, 2026-03-30)
 
 ## Problem and central idea
 

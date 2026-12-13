@@ -1,6 +1,6 @@
 # Recursive Self-Improvement of AI Research Agents: AIDE2
 
-**Source:** [[raw/papers/2609.26457v1.pdf|AIDE2 paper]] (Srikanth et al., arXiv:2609.26457v1, 2026)
+**Source:** [[raw/papers/paper-aide2.pdf|AIDE2 paper]] (Srikanth et al., arXiv:2609.26457v1, 2026)
 
 **Related:** [[Agent Self-Improvement]], [[Recursive Self-Improvement Mechanisms]], [[BOXBOX]], [[Continual Harness]], [[Online and Offline Harness Improvement]]
 

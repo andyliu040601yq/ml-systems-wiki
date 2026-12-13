@@ -1,6 +1,6 @@
 # HarnessX: A Composable, Adaptive, and Evolvable Agent Harness Foundry
 
-**Source:** `raw/papers/2606.14249v3.pdf` (Darwin Agent Team, arXiv:2606.14249v3, 2026-07-23)
+**Source:** `raw/papers/paper-harnessx.pdf` (Darwin Agent Team, arXiv:2606.14249v3, 2026-07-23)
 
 ## Architecture
 
