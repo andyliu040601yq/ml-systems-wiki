@@ -24,6 +24,8 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[SHarP]] - uses single-module ablations to prune redundant agent-harness components against task performance and token cost.
 - [[SGLang]] - language/runtime co-design for executing structured, multi-call LLM programs.
 - [[Vortex]] - programmable, paged-layout-aware sparse attention serving for LLM decode.
+- [[HarnessMM]] - reuses guarded decisions to skip redundant reasoning callbacks.
+- [[RSI for Agent Token Efficiency]] - evaluates quality-constrained harness revision and whole-task token cost.
 
 ## Concepts
 

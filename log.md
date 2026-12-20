@@ -14,3 +14,5 @@
 - 2026-12-10 - Ingested Freehand and MiniMax Code; integrated autonomy-first versus efficiency-engineered harness design, resource accounting, and model-capability-dependent scaffolding trade-offs.
 - 2026-11-30 - Renamed the Harness-Delta Attribution source PDF to the repository's `paper-<title>.pdf` naming convention and updated its wiki source reference.
 - 2026-12-14 - Ingested SHarP; integrated its task-dependent, saliency-guided harness pruning evidence into harness design and engineering comparisons, and standardized all paper PDFs as `paper-<lowercase-title-slug>.pdf` with wiki links updated.
+
+- 2026-12-20 - Ingested HarnessMM and RSI for Agent Token Efficiency, and connected callback reuse, trajectory token accounting, and held-out evaluation across harness design and RSI pages.

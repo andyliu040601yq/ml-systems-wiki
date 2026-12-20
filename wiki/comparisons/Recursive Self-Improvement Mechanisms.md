@@ -25,3 +25,5 @@ Continual Harness couples two time scales: harness edits occur within one contin
 For the separate comparison of fixed, offline, between-attempt, and in-task harness refinement, see [[Online and Offline Harness Improvement]]. For AIDE2's two-level procedure and results, see [[AIDE2]]; the broader taxonomy is [[Agent Self-Improvement]].
 
 For the detailed comparison of harness search substrates and feedback mechanisms, see [[Automated Harness Engineering Methods]].
+
+[[HarnessMM]] uses offline feedback to refine the configuration of a runtime decision reuse controller. [[RSI for Agent Token Efficiency]] evaluates harness revisions with a frozen model and held-out quality and cost measurements. For claims about recursion itself, compare inherited revisions against direct edits under the same search budget.

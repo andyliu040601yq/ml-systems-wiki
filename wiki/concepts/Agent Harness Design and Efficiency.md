@@ -25,3 +25,7 @@ These results are not contradictory head-to-head evidence: model families, tasks
 ## Harnesses as design or optimization targets
 
 Freehand and MiniMax Code are designed harnesses; [[Meta-Harness]], [[AHE]], and [[HarnessX]] search or evolve harness components from feedback. A better evolved benchmark score may reflect overfitting or extra inference compute, so use [[Harness Evolution Gain Attribution]] to interpret deltas. Compare the static design approaches and evolution methods in [[Agent Harness Design and Efficiency Comparison]] and [[Automated Harness Engineering Methods]].
+
+## Calls per task and tokens per call
+
+[[HarnessMM]] removes reasoning callbacks when a previously resolved action is ready. [[RSI for Agent Token Efficiency]] finds savings with little change in call count by reducing repeated input or checker output. Measure input and output separately by call role, along with calls per task and success. Report the search and validation budget separately from deployment tokens so the expected task volume can be used to judge amortization.

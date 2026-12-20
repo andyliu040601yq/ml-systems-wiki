@@ -20,3 +20,7 @@ Harness design spans two questions: **who decides behavior**, and **how the syst
 These positions suggest conditional rather than universal design rules. Specialized prompts/tools may compensate for model weaknesses; the same presets can add cost or constrain a stronger model. General execution interfaces increase composability but make sandboxing and permissions important. Rich tool catalogs need discovery and cache-aware management. Long-horizon agents need explicit memory and cost policies, whether selected by the model or embedded in the harness.
 
 For evolved-harness performance claims, score deltas should be checked for overfitting and test-time scaling using [[Harness Evolution Gain Attribution]]. For a comparison limited to evolution substrates, see [[Automated Harness Engineering Methods]].
+
+## Where token savings occur
+
+[[HarnessMM]] targets calls that can be skipped at the decision boundary. [[RSI for Agent Token Efficiency]] documents savings inside calls that still run. [[MiniMax Code]] offers mechanisms for reducing repeated context and batching tool operations, while [[SHarP]] tests whether modules can be disabled under a quality constraint. These interventions act on different parts of the execution path. Compare them at matched task quality and account for the full trajectory, including failed attempts.
