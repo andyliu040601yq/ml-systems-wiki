@@ -25,3 +25,7 @@ The first four rows share BOXBOX's PERFRACE evaluation and matched four-hour bud
 [[Cache Engineering for Agents]] offers a related but separate RSI example: its recursively improved policy changes active KV-cache participation and is evaluated on held-out tasks. It does not perform Continual Harness's online harness edits or the described model–harness co-learning. See [[Agent Self-Improvement]] for a broader taxonomy. [[Harness–Engine Coordination]] and [[Agentic Serving Scheduling HEAR and TAO]] address serving interfaces and scheduling, not harness self-revision.
 
 [[AIDE2]] operates one level up from these task-local harness revisions: its outer loop changes the research agent's own code and tests candidates across multiple AI R&D tasks under fixed budgets. Its selection and ignition evidence is distinct from the PERFRACE comparison above; see [[Recursive Self-Improvement Mechanisms]].
+
+## Evidence at selection and execution
+
+[[GEPA]] selects prompt candidates using task examples and traces during optimization. [[HarnessPro]] selects offline harness variants using generated tests and cost, offering several deployment operating points. [[Harness-Squared]] uses current-task contrasts to select online edits and carries lessons across tasks. [[Meta-Squared]] can use verifier information when learning editing guidance offline, then freezes that guidance and relies on the live trajectory for task-local edits. Compare these approaches by separately accounting for training feedback, online edit overhead, and held-out outcome measurement.

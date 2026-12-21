@@ -16,3 +16,5 @@
 - 2026-12-14 - Ingested SHarP; integrated its task-dependent, saliency-guided harness pruning evidence into harness design and engineering comparisons, and standardized all paper PDFs as `paper-<lowercase-title-slug>.pdf` with wiki links updated.
 
 - 2026-12-20 - Ingested HarnessMM and RSI for Agent Token Efficiency, and connected callback reuse, trajectory token accounting, and held-out evaluation across harness design and RSI pages.
+
+- 2026-12-21 - Ingested MAML, GEPA, Harness², HarnessPro, and Meta². Integrated cross-task adaptation, candidate selection, and evidence available to online harness editing.

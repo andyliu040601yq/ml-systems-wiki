@@ -26,6 +26,11 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[Vortex]] - programmable, paged-layout-aware sparse attention serving for LLM decode.
 - [[HarnessMM]] - reuses guarded decisions to skip redundant reasoning callbacks.
 - [[RSI for Agent Token Efficiency]] - evaluates quality-constrained harness revision and whole-task token cost.
+- [[MAML]] - Learns a parameter initialization for fast task adaptation.
+- [[GEPA]] - Evolves prompts from trajectory feedback and complementary candidate strengths.
+- [[Harness-Squared]] - Uses current-task probes and cross-task improvement experience.
+- [[HarnessPro]] - Evolves multiple quality and cost operating points.
+- [[Meta-Squared]] - Learns reusable editing guidance while keeping live edits task local.
 
 ## Concepts
 

@@ -35,3 +35,7 @@ Online revision can use task-specific evidence quickly, but may introduce faulty
 For harness revision strategies, see [[Online and Offline Harness Improvement]]. For the separate question of agent workflow metadata interacting with inference-engine state, see [[Harness–Engine Coordination]].
 
 For a method-by-method comparison of automated harness search and evolution, see [[Automated Harness Engineering Methods]].
+
+## What transfers between tasks
+
+[[MAML]] learns weights from which a new task can adapt with a few gradient steps. [[GEPA]] distills feedback into revised prompts. [[Harness-Squared]] revises the procedure that guides future harnessing, while [[Meta-Squared]] learns textual editing guidance offline and keeps the resulting live edits task local. To evaluate transfer, identify what is carried into a new task, what can change during that task, and what supervision is available at each stage.
