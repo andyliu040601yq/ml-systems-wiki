@@ -39,3 +39,7 @@ For a method-by-method comparison of automated harness search and evolution, see
 ## What transfers between tasks
 
 [[MAML]] learns weights from which a new task can adapt with a few gradient steps. [[GEPA]] distills feedback into revised prompts. [[Harness-Squared]] revises the procedure that guides future harnessing, while [[Meta-Squared]] learns textual editing guidance offline and keeps the resulting live edits task local. To evaluate transfer, identify what is carried into a new task, what can change during that task, and what supervision is available at each stage.
+
+## Feedback quality and editor ability
+
+[[ExecCritic]] shows that changing the test source can reverse the effect of feedback even with the repair agent held fixed. [[Verifier-Harness Co-Evolution]] treats feedback quality as a moving target and updates the verifier alongside the state that shapes future responses. [[Waiting for Gödel]] evaluates the editor separately by holding the targets constant. These controls answer different questions about the quality of feedback, the quality of the current agent, and the quality of the edits it produces.

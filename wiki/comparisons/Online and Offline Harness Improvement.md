@@ -29,3 +29,7 @@ The first four rows share BOXBOX's PERFRACE evaluation and matched four-hour bud
 ## Evidence at selection and execution
 
 [[GEPA]] selects prompt candidates using task examples and traces during optimization. [[HarnessPro]] selects offline harness variants using generated tests and cost, offering several deployment operating points. [[Harness-Squared]] uses current-task contrasts to select online edits and carries lessons across tasks. [[Meta-Squared]] can use verifier information when learning editing guidance offline, then freezes that guidance and relies on the live trajectory for task-local edits. Compare these approaches by separately accounting for training feedback, online edit overhead, and held-out outcome measurement.
+
+## Who controls the feedback?
+
+[[ExecCritic]] separates test authoring from source repair and freezes qualified tests before repair. [[Verifier-Harness Co-Evolution]] updates the verifier between tasks and uses it to gate both immediate repairs and retained experience. [[HarnessPro]] uses generated tests to select offline harness variants. Compare the evidence that qualifies each feedback source and check whether evaluation remains independent of the signal that selected the revision. To compare the ability of the editors themselves, hold the target harness fixed as in [[Waiting for Gödel]].

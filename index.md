@@ -31,6 +31,9 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[Harness-Squared]] - Uses current-task probes and cross-task improvement experience.
 - [[HarnessPro]] - Evolves multiple quality and cost operating points.
 - [[Meta-Squared]] - Learns reusable editing guidance while keeping live edits task local.
+- [[ExecCritic]] - Separates test generation from repair and trains both roles.
+- [[Verifier-Harness Co-Evolution]] - Updates a verifier and persistent harness state with frozen model weights.
+- [[Waiting for Gödel]] - Compares initial and evolved editors on the same targets.
 
 ## Concepts
 

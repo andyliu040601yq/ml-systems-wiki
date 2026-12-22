@@ -15,3 +15,7 @@ An HDA-style report should state the task objective, score aggregation, inferenc
 The paper’s evaluation across 21 significant settings found detected overfitting and test-time scaling explained an average 54% and 14% of search-set gain, respectively. Those values characterize the sampled Meta-Harness, SkillOpt, and AHE settings; they are not universal rates for harness evolution. Held-out evaluation remains useful, but may not expose artifacts shared across train and test construction, and does not isolate compute scaling by itself.
 
 See [[Harness-Delta Attribution]] for the protocol and examples, [[Automated Harness Engineering Methods]] for the method comparison, and [[Agent Self-Improvement]] for a broader framework for evaluating self-improvement claims.
+
+## Editor advantage
+
+[[Waiting for Gödel]] compares initial and evolved editors on shared target harnesses. This asks whether later agents produce better edits at comparable starting points. The paper reports fewer tokens per edit without a consistent quality gain. Gain attribution for the resulting harness and measurement of the editor are complementary evaluations.
