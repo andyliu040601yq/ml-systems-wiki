@@ -20,3 +20,5 @@
 - 2026-12-21 - Ingested MAML, GEPA, Harness², HarnessPro, and Meta². Integrated cross-task adaptation, candidate selection, and evidence available to online harness editing.
 
 - 2026-12-22 - Ingested ExecCritic, Verifier–Harness Co-Evolution, and Waiting for Gödel. Connected feedback quality, verifier updates, and controlled editor evaluation.
+
+- 2026-12-24 - Ingested Done But Still Working and Behavioral Rubrics for Harness Evolution. Connected stopping policy evaluation and reusable behavioral requirements.

@@ -33,3 +33,7 @@ The first four rows share BOXBOX's PERFRACE evaluation and matched four-hour bud
 ## Who controls the feedback?
 
 [[ExecCritic]] separates test authoring from source repair and freezes qualified tests before repair. [[Verifier-Harness Co-Evolution]] updates the verifier between tasks and uses it to gate both immediate repairs and retained experience. [[HarnessPro]] uses generated tests to select offline harness variants. Compare the evidence that qualifies each feedback source and check whether evaluation remains independent of the signal that selected the revision. To compare the ability of the editors themselves, hold the target harness fixed as in [[Waiting for Gödel]].
+
+## Behavioral rules and their evaluation
+
+[[Behavioral Rubrics for Harness Evolution]] learns portable behavioral requirements from failures and tracks their implementations. [[Done But Still Working]] evaluates one class of behavioral rules by holding the observed trajectory fixed up to the stopping decision. Rules that steer earlier actions require new rollouts.

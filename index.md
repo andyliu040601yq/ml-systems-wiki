@@ -34,6 +34,8 @@ recursive self-improvement. Concepts and comparisons link evidence across them.
 - [[ExecCritic]] - Separates test generation from repair and trains both roles.
 - [[Verifier-Harness Co-Evolution]] - Updates a verifier and persistent harness state with frozen model weights.
 - [[Waiting for Gödel]] - Compares initial and evolved editors on the same targets.
+- [[Done But Still Working]] - Anytime evaluation of cost and patch quality along coding trajectories.
+- [[Behavioral Rubrics for Harness Evolution]] - Uses behavioral specifications to connect execution evidence to reusable harness revisions.
 
 ## Concepts
 

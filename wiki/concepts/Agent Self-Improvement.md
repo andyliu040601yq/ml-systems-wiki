@@ -43,3 +43,5 @@ For a method-by-method comparison of automated harness search and evolution, see
 ## Feedback quality and editor ability
 
 [[ExecCritic]] shows that changing the test source can reverse the effect of feedback even with the repair agent held fixed. [[Verifier-Harness Co-Evolution]] treats feedback quality as a moving target and updates the verifier alongside the state that shapes future responses. [[Waiting for Gödel]] evaluates the editor separately by holding the targets constant. These controls answer different questions about the quality of feedback, the quality of the current agent, and the quality of the edits it produces.
+
+[[Behavioral Rubrics for Harness Evolution]] preserves behavioral requirements separately from their implementations. [[Done But Still Working]] shows how to evaluate a candidate requirement such as stopping after repeated passes using paired trajectory checkpoints. Reuse the requirement across environments and revalidate the implementation against independent outcomes.
